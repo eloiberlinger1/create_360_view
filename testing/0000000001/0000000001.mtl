@@ -1,0 +1,10 @@
+#  
+#  Wavefront MTL
+#  
+#  
+
+newmtl g0
+map_Kd 0000000001tex0.png
+norm 0000000001norm0.png
+map_ao 0000000001ao0.png
+#  

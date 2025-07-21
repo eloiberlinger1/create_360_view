@@ -1,0 +1,1 @@
+blender --background --python render_blender.py -- demo.glb output_blender 36 512
